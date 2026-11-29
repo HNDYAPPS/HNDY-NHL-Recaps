@@ -73,6 +73,14 @@
       "away": "NYI",
       "shortVideoId": "6408997977112",
       "longVideoId": "6408997790112"
+    },
+    {
+      "rank": 10,
+      "gameId": 2026020424,
+      "home": "DAL",
+      "away": "UTA",
+      "shortVideoId": "6409000349112",
+      "longVideoId": null
     }
   ],
   "liiga": [
