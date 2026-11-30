@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-29",
+  "totalGames": 2,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020429,
+      "home": "BOS",
+      "away": "VAN",
+      "shortVideoId": "6409022934112",
+      "longVideoId": "6409021225112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020428,
+      "home": "CHI",
+      "away": "MIN",
+      "shortVideoId": "6409017972112",
+      "longVideoId": "6409019238112"
+    }
+  ]
+}
