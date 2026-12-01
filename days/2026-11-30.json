@@ -41,6 +41,14 @@
       "away": "CHI",
       "shortVideoId": "6409069918112",
       "longVideoId": "6409070004112"
+    },
+    {
+      "rank": 6,
+      "gameId": 2026020435,
+      "home": "UTA",
+      "away": "MTL",
+      "shortVideoId": "6409071754112",
+      "longVideoId": null
     }
   ]
 }
