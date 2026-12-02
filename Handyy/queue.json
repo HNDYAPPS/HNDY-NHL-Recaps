@@ -1,54 +1,38 @@
 {
-  "date": "2026-11-30",
-  "totalGames": 6,
+  "date": "2026-12-01",
+  "totalGames": 9,
   "games": [
     {
       "rank": 1,
-      "gameId": 2026020430,
-      "home": "NSH",
-      "away": "OTT",
-      "shortVideoId": "6409054642112",
-      "longVideoId": "6409054647112"
+      "gameId": 2026020438,
+      "home": "NYI",
+      "away": "FLA",
+      "shortVideoId": "6409128339112",
+      "longVideoId": "6409128340112"
     },
     {
       "rank": 2,
-      "gameId": 2026020434,
-      "home": "WPG",
-      "away": "CHI",
-      "shortVideoId": "6409069918112",
-      "longVideoId": "6409070004112"
+      "gameId": 2026020437,
+      "home": "NJD",
+      "away": "SJS",
+      "shortVideoId": "6409128387112",
+      "longVideoId": "6409129838112"
     },
     {
       "rank": 3,
-      "gameId": 2026020432,
-      "home": "PIT",
-      "away": "CBJ",
-      "shortVideoId": "6409069281112",
-      "longVideoId": "6409070068112"
+      "gameId": 2026020436,
+      "home": "DET",
+      "away": "CGY",
+      "shortVideoId": "6409126493112",
+      "longVideoId": "6409127574112"
     },
     {
       "rank": 4,
-      "gameId": 2026020433,
-      "home": "TOR",
-      "away": "PHI",
-      "shortVideoId": "6409069707112",
-      "longVideoId": "6409069820112"
-    },
-    {
-      "rank": 5,
-      "gameId": 2026020431,
-      "home": "NYR",
-      "away": "CAR",
-      "shortVideoId": "6409069795112",
-      "longVideoId": "6409070855112"
-    },
-    {
-      "rank": 6,
-      "gameId": 2026020435,
-      "home": "UTA",
-      "away": "MTL",
-      "shortVideoId": "6409072251112",
-      "longVideoId": "6409071856112"
+      "gameId": 2026020439,
+      "home": "WSH",
+      "away": "VAN",
+      "shortVideoId": "6409128048112",
+      "longVideoId": "6409128156112"
     }
   ]
 }
