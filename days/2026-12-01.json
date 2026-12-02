@@ -57,6 +57,22 @@
       "away": "DAL",
       "shortVideoId": "6409134237112",
       "longVideoId": "6409134346112"
+    },
+    {
+      "rank": 8,
+      "gameId": 2026020443,
+      "home": "ANA",
+      "away": "MIN",
+      "shortVideoId": "6409135079112",
+      "longVideoId": "6409136314112"
+    },
+    {
+      "rank": 9,
+      "gameId": 2026020444,
+      "home": "LAK",
+      "away": "VGK",
+      "shortVideoId": "6409136229112",
+      "longVideoId": null
     }
   ],
   "liiga": [
