@@ -12,6 +12,14 @@
     },
     {
       "rank": 2,
+      "gameId": 2026020440,
+      "home": "BOS",
+      "away": "COL",
+      "shortVideoId": "6409130094112",
+      "longVideoId": "6409130196112"
+    },
+    {
+      "rank": 3,
       "gameId": 2026020437,
       "home": "NJD",
       "away": "SJS",
@@ -19,7 +27,7 @@
       "longVideoId": "6409129838112"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "gameId": 2026020436,
       "home": "DET",
       "away": "CGY",
@@ -27,7 +35,7 @@
       "longVideoId": "6409127574112"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "gameId": 2026020439,
       "home": "WSH",
       "away": "VAN",
