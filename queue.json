@@ -17,6 +17,14 @@
       "away": "PIT",
       "shortVideoId": "6409189417112",
       "longVideoId": "6409192148112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020447,
+      "home": "UTA",
+      "away": "WPG",
+      "shortVideoId": "6409196120112",
+      "longVideoId": null
     }
   ],
   "liiga": [
