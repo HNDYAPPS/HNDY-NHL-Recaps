@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-02",
+  "totalGames": 3,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020446,
+      "home": "STL",
+      "away": "PIT",
+      "shortVideoId": "6409189417112",
+      "longVideoId": "6409192148112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020445,
+      "home": "MTL",
+      "away": "TBL",
+      "shortVideoId": "6409190223112",
+      "longVideoId": "6409190410112"
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "I2vwbHGb-WY",
+      "home": "Ässät",
+      "away": "JYP"
+    }
+  ]
+}
