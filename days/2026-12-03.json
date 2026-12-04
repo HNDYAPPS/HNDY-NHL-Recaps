@@ -87,8 +87,16 @@
       "gameId": 2026020458,
       "home": "VGK",
       "away": "UTA",
-      "shortVideoId": "6409253506112",
-      "longVideoId": null
+      "shortVideoId": "6409254104112",
+      "longVideoId": "6409252813112"
+    },
+    {
+      "rank": 12,
+      "gameId": 2026020459,
+      "home": "LAK",
+      "away": "MIN",
+      "shortVideoId": "6409253511112",
+      "longVideoId": "6409252141112"
     }
   ],
   "liiga": [
