@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "totalGames": 4,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020460,
+      "home": "NYI",
+      "away": "SJS",
+      "shortVideoId": "6409298864112",
+      "longVideoId": "6409298467112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020461,
+      "home": "STL",
+      "away": "CHI",
+      "shortVideoId": "6409299664112",
+      "longVideoId": "6409300269112"
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "2Z-IkrlRHEM",
+      "home": "Jukurit",
+      "away": "SaiPa"
+    },
+    {
+      "youtubeId": "IkgYwJEk6_c",
+      "home": "Sport",
+      "away": "KalPa"
+    },
+    {
+      "youtubeId": "TqHbsMukNk0",
+      "home": "Lukko",
+      "away": "Kärpät"
+    },
+    {
+      "youtubeId": "gd106bmKyYY",
+      "home": "HIFK",
+      "away": "KooKoo"
+    },
+    {
+      "youtubeId": "4X_jR61Hp5U",
+      "home": "TPS",
+      "away": "Ässät"
+    }
+  ]
+}
