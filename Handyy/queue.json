@@ -4,6 +4,14 @@
   "games": [
     {
       "rank": 1,
+      "gameId": 2026020462,
+      "home": "VAN",
+      "away": "BUF",
+      "shortVideoId": "6409302534112",
+      "longVideoId": null
+    },
+    {
+      "rank": 2,
       "gameId": 2026020460,
       "home": "NYI",
       "away": "SJS",
@@ -11,7 +19,7 @@
       "longVideoId": "6409298467112"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "gameId": 2026020461,
       "home": "STL",
       "away": "CHI",

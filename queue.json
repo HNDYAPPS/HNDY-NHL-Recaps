@@ -17,6 +17,14 @@
       "away": "CHI",
       "shortVideoId": "6409299664112",
       "longVideoId": "6409300269112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020462,
+      "home": "VAN",
+      "away": "BUF",
+      "shortVideoId": "6409302534112",
+      "longVideoId": null
     }
   ],
   "liiga": [
