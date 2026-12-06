@@ -81,6 +81,22 @@
       "away": "PHI",
       "shortVideoId": "6409335542112",
       "longVideoId": "6409336238112"
+    },
+    {
+      "rank": 11,
+      "gameId": 2026020474,
+      "home": "LAK",
+      "away": "UTA",
+      "shortVideoId": "6409340636112",
+      "longVideoId": null
+    },
+    {
+      "rank": 12,
+      "gameId": 2026020475,
+      "home": "VAN",
+      "away": "DAL",
+      "shortVideoId": "6409339361112",
+      "longVideoId": "6409338866112"
     }
   ],
   "liiga": [
