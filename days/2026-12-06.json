@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-06",
+  "totalGames": 6,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020476,
+      "home": "PIT",
+      "away": "SJS",
+      "shortVideoId": "6409359441112",
+      "longVideoId": "6409358167112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020477,
+      "home": "STL",
+      "away": "NSH",
+      "shortVideoId": "6409363468112",
+      "longVideoId": "6409362867112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020478,
+      "home": "MTL",
+      "away": "OTT",
+      "shortVideoId": "6409365435112",
+      "longVideoId": "6409366886112"
+    },
+    {
+      "rank": 4,
+      "gameId": 2026020479,
+      "home": "CHI",
+      "away": "EDM",
+      "shortVideoId": "6409366497112",
+      "longVideoId": "6409365729112"
+    },
+    {
+      "rank": 5,
+      "gameId": 2026020481,
+      "home": "SEA",
+      "away": "BUF",
+      "shortVideoId": "6409366741112",
+      "longVideoId": null
+    }
+  ]
+}
