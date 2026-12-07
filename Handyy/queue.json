@@ -20,6 +20,14 @@
     },
     {
       "rank": 3,
+      "gameId": 2026020480,
+      "home": "ANA",
+      "away": "WPG",
+      "shortVideoId": "6409366849112",
+      "longVideoId": null
+    },
+    {
+      "rank": 4,
       "gameId": 2026020478,
       "home": "MTL",
       "away": "OTT",
@@ -27,15 +35,15 @@
       "longVideoId": "6409366886112"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "gameId": 2026020481,
       "home": "SEA",
       "away": "BUF",
-      "shortVideoId": "6409366741112",
-      "longVideoId": null
+      "shortVideoId": "6409366844112",
+      "longVideoId": "6409367531112"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "gameId": 2026020479,
       "home": "CHI",
       "away": "EDM",

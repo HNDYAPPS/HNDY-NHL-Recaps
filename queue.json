@@ -36,11 +36,19 @@
     },
     {
       "rank": 5,
+      "gameId": 2026020480,
+      "home": "ANA",
+      "away": "WPG",
+      "shortVideoId": "6409366849112",
+      "longVideoId": null
+    },
+    {
+      "rank": 6,
       "gameId": 2026020481,
       "home": "SEA",
       "away": "BUF",
-      "shortVideoId": "6409366741112",
-      "longVideoId": null
+      "shortVideoId": "6409366844112",
+      "longVideoId": "6409367531112"
     }
   ]
 }
