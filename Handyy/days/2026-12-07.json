@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "totalGames": 4,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020484,
+      "home": "NYR",
+      "away": "NJD",
+      "shortVideoId": "6409408128112",
+      "longVideoId": "6409408703112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020483,
+      "home": "TBL",
+      "away": "CBJ",
+      "shortVideoId": "6409409510112",
+      "longVideoId": "6409407668112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020482,
+      "home": "NYI",
+      "away": "COL",
+      "shortVideoId": "6409395935112",
+      "longVideoId": "6409397484112"
+    }
+  ]
+}
