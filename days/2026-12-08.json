@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-08",
+  "totalGames": 10,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020486,
+      "home": "MTL",
+      "away": "VGK",
+      "shortVideoId": "6409453548112",
+      "longVideoId": "6409452089112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020487,
+      "home": "OTT",
+      "away": "ANA",
+      "shortVideoId": "6409450802112",
+      "longVideoId": "6409452935112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020488,
+      "home": "FLA",
+      "away": "BOS",
+      "shortVideoId": "6409452013112",
+      "longVideoId": "6409453447112"
+    },
+    {
+      "rank": 4,
+      "gameId": 2026020490,
+      "home": "CAR",
+      "away": "NYR",
+      "shortVideoId": "6409453839112",
+      "longVideoId": "6409452577112"
+    },
+    {
+      "rank": 5,
+      "gameId": 2026020492,
+      "home": "WPG",
+      "away": "PHI",
+      "shortVideoId": "6409452049112",
+      "longVideoId": "6409450902112"
+    },
+    {
+      "rank": 6,
+      "gameId": 2026020489,
+      "home": "PIT",
+      "away": "CHI",
+      "shortVideoId": "6409454156112",
+      "longVideoId": "6409454249112"
+    },
+    {
+      "rank": 7,
+      "gameId": 2026020491,
+      "home": "STL",
+      "away": "COL",
+      "shortVideoId": "6409454403112",
+      "longVideoId": null
+    },
+    {
+      "rank": 8,
+      "gameId": 2026020493,
+      "home": "CGY",
+      "away": "NSH",
+      "shortVideoId": "6409453920112",
+      "longVideoId": "6409453628112"
+    },
+    {
+      "rank": 9,
+      "gameId": 2026020494,
+      "home": "MIN",
+      "away": "EDM",
+      "shortVideoId": "6409454292112",
+      "longVideoId": "6409452718112"
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "VfHuuEdQ5XI",
+      "home": "HIFK",
+      "away": "Sport"
+    },
+    {
+      "youtubeId": "KaGBKyjWN3k",
+      "home": "JYP",
+      "away": "TPS"
+    },
+    {
+      "youtubeId": "nj1DNabW2-I",
+      "home": "SaiPa",
+      "away": "K-Espoo"
+    },
+    {
+      "youtubeId": "W_qmZv388Bg",
+      "home": "Tappara",
+      "away": "Pelicans"
+    }
+  ]
+}
