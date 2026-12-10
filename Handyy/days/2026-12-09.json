@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "totalGames": 3,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020496,
+      "home": "NJD",
+      "away": "DET",
+      "shortVideoId": "6409495105112",
+      "longVideoId": "6409494526112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020497,
+      "home": "DAL",
+      "away": "TOR",
+      "shortVideoId": "6409495810112",
+      "longVideoId": "6409496699112"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-09",
+  "totalGames": 3,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020496,
+      "home": "NJD",
+      "away": "DET",
+      "shortVideoId": "6409495105112",
+      "longVideoId": "6409494526112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020497,
+      "home": "DAL",
+      "away": "TOR",
+      "shortVideoId": "6409495810112",
+      "longVideoId": "6409496699112"
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "XfU5Unj4sIE",
+      "home": "KalPa",
+      "away": "TPS"
+    },
+    {
+      "youtubeId": "OP7eDQoCFCA",
+      "home": "Ässät",
+      "away": "KooKoo"
+    },
+    {
+      "youtubeId": "tAQYvtyCQXI",
+      "home": "K-Espoo",
+      "away": "HPK"
+    },
+    {
+      "youtubeId": "WNEModzIIOE",
+      "home": "Jukurit",
+      "away": "HIFK"
+    },
+    {
+      "youtubeId": "sEKJtL1s0x4",
+      "home": "Jokerit",
+      "away": "Kärpät"
+    },
+    {
+      "youtubeId": "-456NKogKY0",
+      "home": "Pelicans",
+      "away": "Ilves"
+    }
+  ]
+}
