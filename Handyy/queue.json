@@ -4,6 +4,14 @@
   "games": [
     {
       "rank": 1,
+      "gameId": 2026020498,
+      "home": "LAK",
+      "away": "SJS",
+      "shortVideoId": "6409498580112",
+      "longVideoId": "6409498657112"
+    },
+    {
+      "rank": 2,
       "gameId": 2026020496,
       "home": "NJD",
       "away": "DET",
@@ -11,7 +19,7 @@
       "longVideoId": "6409494526112"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "gameId": 2026020497,
       "home": "DAL",
       "away": "TOR",
