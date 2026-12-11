@@ -60,14 +60,22 @@
     },
     {
       "rank": 8,
-      "gameId": 2026020508,
-      "home": "VAN",
-      "away": "NSH",
-      "shortVideoId": "6409552389112",
+      "gameId": 2026020507,
+      "home": "UTA",
+      "away": "STL",
+      "shortVideoId": "6409552200112",
       "longVideoId": null
     },
     {
       "rank": 9,
+      "gameId": 2026020508,
+      "home": "VAN",
+      "away": "NSH",
+      "shortVideoId": "6409552389112",
+      "longVideoId": "6409553643112"
+    },
+    {
+      "rank": 10,
       "gameId": 2026020499,
       "home": "BUF",
       "away": "EDM",
