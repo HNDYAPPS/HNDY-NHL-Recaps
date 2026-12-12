@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-11",
+  "totalGames": 4,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020510,
+      "home": "DET",
+      "away": "NYR",
+      "shortVideoId": "6409599167112",
+      "longVideoId": "6409600931112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020511,
+      "home": "PHI",
+      "away": "CGY",
+      "shortVideoId": "6409599306112",
+      "longVideoId": "6409598826112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020512,
+      "home": "CAR",
+      "away": "NYI",
+      "shortVideoId": "6409599760112",
+      "longVideoId": "6409600547112"
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "s9pub_6f8yw",
+      "home": "Lukko",
+      "away": "Ässät"
+    },
+    {
+      "youtubeId": "71SkrZCcxTI",
+      "home": "SaiPa",
+      "away": "KalPa"
+    },
+    {
+      "youtubeId": "42BTU7Cvcdg",
+      "home": "Sport",
+      "away": "Jukurit"
+    },
+    {
+      "youtubeId": "Ynm4ODzi7nw",
+      "home": "JYP",
+      "away": "Jokerit"
+    },
+    {
+      "youtubeId": "6U3d5yluYB0",
+      "home": "Pelicans",
+      "away": "HPK"
+    },
+    {
+      "youtubeId": "8eK4ectOzIc",
+      "home": "TPS",
+      "away": "Tappara"
+    }
+  ]
+}
