@@ -44,6 +44,14 @@
     },
     {
       "rank": 6,
+      "gameId": 2026020514,
+      "home": "BOS",
+      "away": "NJD",
+      "shortVideoId": "6409628123112",
+      "longVideoId": "6409629293112"
+    },
+    {
+      "rank": 7,
       "gameId": 2026020522,
       "home": "CHI",
       "away": "UTA",
@@ -51,20 +59,12 @@
       "longVideoId": "6409639634112"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "gameId": 2026020520,
       "home": "OTT",
       "away": "EDM",
       "shortVideoId": "6409641202112",
       "longVideoId": "6409639842112"
-    },
-    {
-      "rank": 8,
-      "gameId": 2026020514,
-      "home": "BOS",
-      "away": "NJD",
-      "shortVideoId": "6409628123112",
-      "longVideoId": "6409629293112"
     },
     {
       "rank": 9,
