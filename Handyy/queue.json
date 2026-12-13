@@ -1,45 +1,93 @@
 {
-  "date": "2026-12-11",
-  "totalGames": 4,
+  "date": "2026-12-12",
+  "totalGames": 13,
   "games": [
     {
       "rank": 1,
-      "gameId": 2026020512,
-      "home": "CAR",
-      "away": "NYI",
-      "shortVideoId": "6409599760112",
-      "longVideoId": "6409600547112"
+      "gameId": 2026020523,
+      "home": "DAL",
+      "away": "STL",
+      "shortVideoId": "6409642763112",
+      "longVideoId": null
     },
     {
       "rank": 2,
-      "gameId": 2026020510,
+      "gameId": 2026020521,
       "home": "DET",
-      "away": "NYR",
-      "shortVideoId": "6409599167112",
-      "longVideoId": "6409600931112"
+      "away": "FLA",
+      "shortVideoId": "6409640056112",
+      "longVideoId": "6409640154112"
     },
     {
       "rank": 3,
-      "gameId": 2026020513,
-      "home": "SJS",
-      "away": "LAK",
-      "shortVideoId": "6409604821112",
-      "longVideoId": "6409604702112"
+      "gameId": 2026020519,
+      "home": "TOR",
+      "away": "VGK",
+      "shortVideoId": "6409643013112",
+      "longVideoId": "6409642615112"
     },
     {
       "rank": 4,
-      "gameId": 2026020511,
-      "home": "PHI",
-      "away": "CGY",
-      "shortVideoId": "6409599306112",
-      "longVideoId": "6409598826112"
+      "gameId": 2026020518,
+      "home": "BUF",
+      "away": "ANA",
+      "shortVideoId": "6409640225112",
+      "longVideoId": "6409641002112"
+    },
+    {
+      "rank": 5,
+      "gameId": 2026020514,
+      "home": "BOS",
+      "away": "NJD",
+      "shortVideoId": "6409628123112",
+      "longVideoId": "6409629293112"
+    },
+    {
+      "rank": 6,
+      "gameId": 2026020522,
+      "home": "CHI",
+      "away": "UTA",
+      "shortVideoId": "6409638653112",
+      "longVideoId": "6409639634112"
+    },
+    {
+      "rank": 7,
+      "gameId": 2026020520,
+      "home": "OTT",
+      "away": "EDM",
+      "shortVideoId": "6409641202112",
+      "longVideoId": "6409639842112"
+    },
+    {
+      "rank": 8,
+      "gameId": 2026020515,
+      "home": "CBJ",
+      "away": "MTL",
+      "shortVideoId": "6409628407112",
+      "longVideoId": "6409627648112"
+    },
+    {
+      "rank": 9,
+      "gameId": 2026020516,
+      "home": "TBL",
+      "away": "PIT",
+      "shortVideoId": "6409632974112",
+      "longVideoId": "6409633547112"
+    },
+    {
+      "rank": 10,
+      "gameId": 2026020517,
+      "home": "MIN",
+      "away": "WPG",
+      "shortVideoId": "6409633720112",
+      "longVideoId": "6409633833112"
     }
   ],
   "liiga": [
     {
-      "youtubeId": "Ynm4ODzi7nw",
-      "home": "JYP",
-      "away": "Jokerit"
+      "youtubeId": "_u9D0IwDGOI",
+      "home": "HPK",
+      "away": "JYP"
     }
   ]
 }
