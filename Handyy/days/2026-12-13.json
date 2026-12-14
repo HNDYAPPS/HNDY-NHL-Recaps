@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "totalGames": 4,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020530,
+      "home": "STL",
+      "away": "TBL",
+      "shortVideoId": "6409670672112",
+      "longVideoId": null
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020529,
+      "home": "TOR",
+      "away": "ANA",
+      "shortVideoId": "6409669631112",
+      "longVideoId": "6409670808112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020528,
+      "home": "NYR",
+      "away": "CBJ",
+      "shortVideoId": "6409668028112",
+      "longVideoId": "6409667348112"
+    },
+    {
+      "rank": 4,
+      "gameId": 2026020527,
+      "home": "CAR",
+      "away": "BOS",
+      "shortVideoId": "6409660861112",
+      "longVideoId": "6409662048112"
+    }
+  ]
+}
