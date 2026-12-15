@@ -1,38 +1,37 @@
 {
-  "date": "2026-12-13",
-  "totalGames": 4,
+  "date": "2026-12-14",
+  "totalGames": 5,
   "games": [
     {
       "rank": 1,
-      "gameId": 2026020527,
-      "home": "CAR",
-      "away": "BOS",
-      "shortVideoId": "6409660861112",
-      "longVideoId": "6409662048112"
+      "gameId": 2026020531,
+      "home": "OTT",
+      "away": "BUF",
+      "shortVideoId": "6409703475112",
+      "longVideoId": "6409705750112"
     },
     {
       "rank": 2,
-      "gameId": 2026020528,
-      "home": "NYR",
-      "away": "CBJ",
-      "shortVideoId": "6409668028112",
-      "longVideoId": "6409667348112"
+      "gameId": 2026020532,
+      "home": "PHI",
+      "away": "FLA",
+      "shortVideoId": "6409717651112",
+      "longVideoId": "6409716179112"
     },
     {
       "rank": 3,
-      "gameId": 2026020529,
-      "home": "TOR",
-      "away": "ANA",
-      "shortVideoId": "6409669631112",
-      "longVideoId": "6409670808112"
-    },
+      "gameId": 2026020533,
+      "home": "MTL",
+      "away": "EDM",
+      "shortVideoId": "6409715394112",
+      "longVideoId": "6409716897112"
+    }
+  ],
+  "liiga": [
     {
-      "rank": 4,
-      "gameId": 2026020530,
-      "home": "STL",
-      "away": "TBL",
-      "shortVideoId": "6409671543112",
-      "longVideoId": "6409671642112"
+      "youtubeId": "RF0T6dLY7sQ",
+      "home": "K-Espoo",
+      "away": "Jukurit"
     }
   ]
 }
