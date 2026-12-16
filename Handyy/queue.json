@@ -68,6 +68,14 @@
     },
     {
       "rank": 9,
+      "gameId": 2026020546,
+      "home": "DAL",
+      "away": "WSH",
+      "shortVideoId": "6409778935112",
+      "longVideoId": null
+    },
+    {
+      "rank": 10,
       "gameId": 2026020542,
       "home": "STL",
       "away": "WPG",
@@ -75,7 +83,7 @@
       "longVideoId": "6409778072112"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "gameId": 2026020538,
       "home": "DET",
       "away": "LAK",
