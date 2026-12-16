@@ -73,6 +73,14 @@
       "away": "TOR",
       "shortVideoId": "6409778655112",
       "longVideoId": "6409777385112"
+    },
+    {
+      "rank": 10,
+      "gameId": 2026020545,
+      "home": "UTA",
+      "away": "NYI",
+      "shortVideoId": "6409778149112",
+      "longVideoId": null
     }
   ],
   "liiga": [
