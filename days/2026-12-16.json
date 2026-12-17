@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "totalGames": 4,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020547,
+      "home": "PHI",
+      "away": "NYR",
+      "shortVideoId": "6409822830112",
+      "longVideoId": "6409822828112"
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "veYfNfKH4oA",
+      "home": "Jokerit",
+      "away": "Lukko"
+    },
+    {
+      "youtubeId": "dJvm7X4JJOA",
+      "home": "Sport",
+      "away": "JYP"
+    },
+    {
+      "youtubeId": "7CEButkoyZc",
+      "home": "HIFK",
+      "away": "Pelicans"
+    }
+  ]
+}
