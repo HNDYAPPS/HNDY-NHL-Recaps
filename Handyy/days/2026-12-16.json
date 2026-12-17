@@ -4,11 +4,27 @@
   "games": [
     {
       "rank": 1,
+      "gameId": 2026020548,
+      "home": "COL",
+      "away": "NYI",
+      "shortVideoId": "6409825602112",
+      "longVideoId": null
+    },
+    {
+      "rank": 2,
       "gameId": 2026020547,
       "home": "PHI",
       "away": "NYR",
       "shortVideoId": "6409822830112",
       "longVideoId": "6409822828112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020549,
+      "home": "ANA",
+      "away": "VAN",
+      "shortVideoId": "6409826594112",
+      "longVideoId": null
     }
   ],
   "liiga": [
