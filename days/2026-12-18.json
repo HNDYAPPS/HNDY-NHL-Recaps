@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-18",
+  "totalGames": 8,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020560,
+      "home": "OTT",
+      "away": "CHI",
+      "shortVideoId": "6409904181112",
+      "longVideoId": "6409905335112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020561,
+      "home": "NYR",
+      "away": "NSH",
+      "shortVideoId": "6409919636112",
+      "longVideoId": "6409919433112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020562,
+      "home": "PHI",
+      "away": "DET",
+      "shortVideoId": "6409919111112",
+      "longVideoId": "6409920689112"
+    },
+    {
+      "rank": 4,
+      "gameId": 2026020563,
+      "home": "PIT",
+      "away": "SEA",
+      "shortVideoId": "6409921073112",
+      "longVideoId": "6409920882112"
+    },
+    {
+      "rank": 5,
+      "gameId": 2026020559,
+      "home": "BUF",
+      "away": "MTL",
+      "shortVideoId": "6409920728112",
+      "longVideoId": "6409922814112"
+    },
+    {
+      "rank": 6,
+      "gameId": 2026020564,
+      "home": "MIN",
+      "away": "ANA",
+      "shortVideoId": "6409922920112",
+      "longVideoId": null
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "TNtD238tNMg",
+      "home": "Pelicans",
+      "away": "TPS"
+    },
+    {
+      "youtubeId": "pNy8HoSsnl0",
+      "home": "JYP",
+      "away": "Ässät"
+    },
+    {
+      "youtubeId": "XUMl0uhgVqs",
+      "home": "Jukurit",
+      "away": "Jokerit"
+    },
+    {
+      "youtubeId": "pt-uHuNBzCc",
+      "home": "Tappara",
+      "away": "KalPa"
+    },
+    {
+      "youtubeId": "Qs5TqDsMk1w",
+      "home": "SaiPa",
+      "away": "HPK"
+    },
+    {
+      "youtubeId": "KfadMFYgYtw",
+      "home": "HIFK",
+      "away": "Lukko"
+    }
+  ]
+}
