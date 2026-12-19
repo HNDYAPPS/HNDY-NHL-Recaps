@@ -57,6 +57,14 @@
       "away": "CAR",
       "shortVideoId": "6409925531112",
       "longVideoId": "6409924663112"
+    },
+    {
+      "rank": 8,
+      "gameId": 2026020566,
+      "home": "VGK",
+      "away": "NYI",
+      "shortVideoId": "6409925258112",
+      "longVideoId": null
     }
   ],
   "liiga": [
