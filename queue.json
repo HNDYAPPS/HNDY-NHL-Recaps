@@ -49,6 +49,14 @@
       "away": "ANA",
       "shortVideoId": "6409922920112",
       "longVideoId": "6409923813112"
+    },
+    {
+      "rank": 7,
+      "gameId": 2026020565,
+      "home": "COL",
+      "away": "CAR",
+      "shortVideoId": "6409925531112",
+      "longVideoId": null
     }
   ],
   "liiga": [
