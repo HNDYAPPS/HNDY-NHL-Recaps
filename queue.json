@@ -65,6 +65,14 @@
       "away": "DAL",
       "shortVideoId": "6409947498112",
       "longVideoId": "6409948314112"
+    },
+    {
+      "rank": 9,
+      "gameId": 2026020575,
+      "home": "VAN",
+      "away": "SJS",
+      "shortVideoId": "6409951591112",
+      "longVideoId": null
     }
   ],
   "liiga": [
