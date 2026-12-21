@@ -74,5 +74,12 @@
       "shortVideoId": "6409976661112",
       "longVideoId": "6409977147112"
     }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "IRqYzLZoC0g",
+      "home": "Jokerit",
+      "away": "SaiPa"
+    }
   ]
 }
