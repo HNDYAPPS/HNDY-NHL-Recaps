@@ -33,6 +33,14 @@
       "away": "UTA",
       "shortVideoId": "6410025297112",
       "longVideoId": "6410022771112"
+    },
+    {
+      "rank": 5,
+      "gameId": 2026020589,
+      "home": "VGK",
+      "away": "CAR",
+      "shortVideoId": "6410026853112",
+      "longVideoId": null
     }
   ],
   "liiga": [
