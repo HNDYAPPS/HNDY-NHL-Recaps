@@ -52,6 +52,14 @@
     },
     {
       "rank": 7,
+      "gameId": 2026020599,
+      "home": "SEA",
+      "away": "SJS",
+      "shortVideoId": "6410077906112",
+      "longVideoId": null
+    },
+    {
+      "rank": 8,
       "gameId": 2026020596,
       "home": "NSH",
       "away": "WPG",
@@ -59,7 +67,7 @@
       "longVideoId": "6410077524112"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "gameId": 2026020591,
       "home": "NYI",
       "away": "BOS",
@@ -67,7 +75,7 @@
       "longVideoId": "6410073245112"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "gameId": 2026020592,
       "home": "NYR",
       "away": "NJD",
@@ -75,12 +83,12 @@
       "longVideoId": "6410073531112"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "gameId": 2026020600,
       "home": "ANA",
       "away": "VGK",
       "shortVideoId": "6410078358112",
-      "longVideoId": null
+      "longVideoId": "6410077705112"
     }
   ]
 }
