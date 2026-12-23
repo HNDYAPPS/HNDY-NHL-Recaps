@@ -73,6 +73,14 @@
       "away": "NJD",
       "shortVideoId": "6410074594112",
       "longVideoId": "6410073531112"
+    },
+    {
+      "rank": 10,
+      "gameId": 2026020600,
+      "home": "ANA",
+      "away": "VGK",
+      "shortVideoId": "6410078358112",
+      "longVideoId": null
     }
   ]
 }
