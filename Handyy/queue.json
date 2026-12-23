@@ -55,8 +55,8 @@
       "gameId": 2026020599,
       "home": "SEA",
       "away": "SJS",
-      "shortVideoId": "6410077906112",
-      "longVideoId": null
+      "shortVideoId": "6410079653112",
+      "longVideoId": "6410079751112"
     },
     {
       "rank": 8,
@@ -87,7 +87,7 @@
       "gameId": 2026020600,
       "home": "ANA",
       "away": "VGK",
-      "shortVideoId": "6410078358112",
+      "shortVideoId": "6410079154112",
       "longVideoId": "6410077705112"
     }
   ]
