@@ -66,5 +66,12 @@
       "shortVideoId": "6410212205112",
       "longVideoId": "6410211114112"
     }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "hUTuzwaWGyY",
+      "home": "Kärpät",
+      "away": "JYP"
+    }
   ]
 }

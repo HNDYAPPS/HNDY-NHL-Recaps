@@ -66,5 +66,47 @@
       "shortVideoId": "6410214601112",
       "longVideoId": "6410213339112"
     }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "ARCGPN0Mx-g",
+      "home": "Tappara",
+      "away": "KooKoo"
+    },
+    {
+      "youtubeId": "hUTuzwaWGyY",
+      "home": "Kärpät",
+      "away": "JYP"
+    },
+    {
+      "youtubeId": "toFTVXO5zUY",
+      "home": "K-Espoo",
+      "away": "Pelicans"
+    },
+    {
+      "youtubeId": "_m-g3HvgGnI",
+      "home": "Jukurit",
+      "away": "SaiPa"
+    },
+    {
+      "youtubeId": "D79OdsnFzxA",
+      "home": "Jokerit",
+      "away": "HPK"
+    },
+    {
+      "youtubeId": "FCQzresrfwo",
+      "home": "Sport",
+      "away": "Lukko"
+    },
+    {
+      "youtubeId": "XqG8p93oyG4",
+      "home": "KalPa",
+      "away": "HIFK"
+    },
+    {
+      "youtubeId": "R0v71a6Hs0Y",
+      "home": "TPS",
+      "away": "Ässät"
+    }
   ]
 }
