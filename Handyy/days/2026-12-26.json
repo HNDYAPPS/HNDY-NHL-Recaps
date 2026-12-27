@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-26",
+  "totalGames": 11,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020601,
+      "home": "FLA",
+      "away": "TBL",
+      "shortVideoId": "6410209788112",
+      "longVideoId": "6410210178112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020605,
+      "home": "WSH",
+      "away": "CBJ",
+      "shortVideoId": "6410214601112",
+      "longVideoId": "6410213339112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020606,
+      "home": "CAR",
+      "away": "PIT",
+      "shortVideoId": "6410211624112",
+      "longVideoId": "6410213361112"
+    },
+    {
+      "rank": 4,
+      "gameId": 2026020604,
+      "home": "MTL",
+      "away": "TOR",
+      "shortVideoId": "6410212037112",
+      "longVideoId": "6410212524112"
+    },
+    {
+      "rank": 5,
+      "gameId": 2026020608,
+      "home": "MIN",
+      "away": "WPG",
+      "shortVideoId": "6410211434112",
+      "longVideoId": "6410211135112"
+    },
+    {
+      "rank": 6,
+      "gameId": 2026020602,
+      "home": "BOS",
+      "away": "NYI",
+      "shortVideoId": "6410213668112",
+      "longVideoId": "6410212605112"
+    },
+    {
+      "rank": 7,
+      "gameId": 2026020607,
+      "home": "NSH",
+      "away": "DET",
+      "shortVideoId": "6410213468112",
+      "longVideoId": "6410212998112"
+    },
+    {
+      "rank": 8,
+      "gameId": 2026020603,
+      "home": "BUF",
+      "away": "NJD",
+      "shortVideoId": "6410212205112",
+      "longVideoId": "6410211114112"
+    }
+  ]
+}
