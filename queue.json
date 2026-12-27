@@ -65,6 +65,30 @@
       "away": "CBJ",
       "shortVideoId": "6410214601112",
       "longVideoId": "6410213339112"
+    },
+    {
+      "rank": 9,
+      "gameId": 2026020609,
+      "home": "CGY",
+      "away": "VAN",
+      "shortVideoId": "6410215853112",
+      "longVideoId": "6410217329112"
+    },
+    {
+      "rank": 10,
+      "gameId": 2026020610,
+      "home": "LAK",
+      "away": "UTA",
+      "shortVideoId": "6410217423112",
+      "longVideoId": "6410217336112"
+    },
+    {
+      "rank": 11,
+      "gameId": 2026020611,
+      "home": "SJS",
+      "away": "VGK",
+      "shortVideoId": "6410215170112",
+      "longVideoId": "6410215945112"
     }
   ],
   "liiga": [
