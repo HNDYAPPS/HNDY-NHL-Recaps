@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-28",
+  "totalGames": 0,
+  "games": [],
+  "liiga": [
+    {
+      "youtubeId": "o6fKYr12flk",
+      "home": "K-Espoo",
+      "away": "Tappara"
+    },
+    {
+      "youtubeId": "6XUYc63qWFE",
+      "home": "JYP",
+      "away": "HIFK"
+    },
+    {
+      "youtubeId": "WjOcERLxIFQ",
+      "home": "Lukko",
+      "away": "KalPa"
+    },
+    {
+      "youtubeId": "Zz4aJsKvdfU",
+      "home": "SaiPa",
+      "away": "Pelicans"
+    },
+    {
+      "youtubeId": "VGRus9l5y0U",
+      "home": "KooKoo",
+      "away": "Kärpät"
+    }
+  ]
+}

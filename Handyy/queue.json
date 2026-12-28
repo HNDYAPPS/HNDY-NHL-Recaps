@@ -1,62 +1,12 @@
 {
-  "date": "2026-12-27",
-  "totalGames": 7,
-  "games": [
+  "date": "2026-12-28",
+  "totalGames": 0,
+  "games": [],
+  "liiga": [
     {
-      "rank": 1,
-      "gameId": 2026020615,
-      "home": "MTL",
-      "away": "DAL",
-      "shortVideoId": "6410234508112",
-      "longVideoId": "6410234400112"
-    },
-    {
-      "rank": 2,
-      "gameId": 2026020613,
-      "home": "CBJ",
-      "away": "EDM",
-      "shortVideoId": "6410232581112",
-      "longVideoId": "6410232494112"
-    },
-    {
-      "rank": 3,
-      "gameId": 2026020617,
-      "home": "NYI",
-      "away": "OTT",
-      "shortVideoId": "6410233400112",
-      "longVideoId": "6410234979112"
-    },
-    {
-      "rank": 4,
-      "gameId": 2026020618,
-      "home": "ANA",
-      "away": "COL",
-      "shortVideoId": "6410233344112",
-      "longVideoId": "6410234914112"
-    },
-    {
-      "rank": 5,
-      "gameId": 2026020614,
-      "home": "STL",
-      "away": "NYR",
-      "shortVideoId": "6410229967112",
-      "longVideoId": "6410229885112"
-    },
-    {
-      "rank": 6,
-      "gameId": 2026020616,
-      "home": "NJD",
-      "away": "BOS",
-      "shortVideoId": "6410234093112",
-      "longVideoId": "6410233301112"
-    },
-    {
-      "rank": 7,
-      "gameId": 2026020612,
-      "home": "CHI",
-      "away": "PHI",
-      "shortVideoId": "6410226840112",
-      "longVideoId": "6410225865112"
+      "youtubeId": "6XUYc63qWFE",
+      "home": "JYP",
+      "away": "HIFK"
     }
   ]
 }
