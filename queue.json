@@ -1,7 +1,56 @@
 {
   "date": "2026-12-28",
-  "totalGames": 0,
-  "games": [],
+  "totalGames": 7,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020619,
+      "home": "MIN",
+      "away": "VGK",
+      "shortVideoId": "6410257041112",
+      "longVideoId": "6410257920112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020620,
+      "home": "BUF",
+      "away": "DET",
+      "shortVideoId": "6410267309112",
+      "longVideoId": "6410267126112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020621,
+      "home": "FLA",
+      "away": "NSH",
+      "shortVideoId": "6410266641112",
+      "longVideoId": "6410266442112"
+    },
+    {
+      "rank": 4,
+      "gameId": 2026020622,
+      "home": "WSH",
+      "away": "EDM",
+      "shortVideoId": "6410265358112",
+      "longVideoId": "6410266815112"
+    },
+    {
+      "rank": 5,
+      "gameId": 2026020623,
+      "home": "CAR",
+      "away": "TBL",
+      "shortVideoId": "6410264866112",
+      "longVideoId": "6410265926112"
+    },
+    {
+      "rank": 6,
+      "gameId": 2026020624,
+      "home": "WPG",
+      "away": "SJS",
+      "shortVideoId": "6410267109112",
+      "longVideoId": "6410267311112"
+    }
+  ],
   "liiga": [
     {
       "youtubeId": "o6fKYr12flk",
