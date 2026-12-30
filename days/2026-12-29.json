@@ -57,6 +57,22 @@
       "away": "SJS",
       "shortVideoId": "6410304100112",
       "longVideoId": "6410303032112"
+    },
+    {
+      "rank": 8,
+      "gameId": 2026020633,
+      "home": "COL",
+      "away": "STL",
+      "shortVideoId": "6410304941112",
+      "longVideoId": "6410305617112"
+    },
+    {
+      "rank": 9,
+      "gameId": 2026020634,
+      "home": "UTA",
+      "away": "NJD",
+      "shortVideoId": "6410306798112",
+      "longVideoId": "6410306706112"
     }
   ],
   "liiga": [
