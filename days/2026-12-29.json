@@ -58,5 +58,27 @@
       "shortVideoId": "6410304100112",
       "longVideoId": null
     }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "U-K-8ZABxXI",
+      "home": "Ässät",
+      "away": "Jukurit"
+    },
+    {
+      "youtubeId": "ZA3tK-fhQ_o",
+      "home": "Jokerit",
+      "away": "K-Espoo"
+    },
+    {
+      "youtubeId": "rAYfEwDSsi0",
+      "home": "Pelicans",
+      "away": "KalPa"
+    },
+    {
+      "youtubeId": "yP6gpO6Nk-c",
+      "home": "HPK",
+      "away": "TPS"
+    }
   ]
 }
