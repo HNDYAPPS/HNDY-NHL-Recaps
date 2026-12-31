@@ -31,8 +31,15 @@
       "gameId": 2026020640,
       "home": "VAN",
       "away": "SEA",
-      "shortVideoId": "6410343523112",
-      "longVideoId": null
+      "shortVideoId": "6410342718112",
+      "longVideoId": "6410344479112"
+    }
+  ],
+  "liiga": [
+    {
+      "youtubeId": "6FGtLaCkhGI",
+      "home": "JYP",
+      "away": "Sport"
     }
   ]
 }
