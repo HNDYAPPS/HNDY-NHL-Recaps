@@ -4,6 +4,14 @@
   "games": [
     {
       "rank": 1,
+      "gameId": 2026020641,
+      "home": "LAK",
+      "away": "TOR",
+      "shortVideoId": "6410344213112",
+      "longVideoId": "6410343823112"
+    },
+    {
+      "rank": 2,
       "gameId": 2026020638,
       "home": "FLA",
       "away": "BUF",
@@ -11,7 +19,7 @@
       "longVideoId": "6410342337112"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "gameId": 2026020637,
       "home": "NYI",
       "away": "WSH",
@@ -19,7 +27,7 @@
       "longVideoId": "6410336141112"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "gameId": 2026020639,
       "home": "BOS",
       "away": "EDM",
@@ -27,7 +35,7 @@
       "longVideoId": "6410341592112"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "gameId": 2026020640,
       "home": "VAN",
       "away": "SEA",
