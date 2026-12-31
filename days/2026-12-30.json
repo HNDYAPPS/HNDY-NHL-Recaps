@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "totalGames": 5,
+  "games": [
+    {
+      "rank": 1,
+      "gameId": 2026020637,
+      "home": "NYI",
+      "away": "WSH",
+      "shortVideoId": "6410335341112",
+      "longVideoId": "6410336141112"
+    },
+    {
+      "rank": 2,
+      "gameId": 2026020638,
+      "home": "FLA",
+      "away": "BUF",
+      "shortVideoId": "6410341649112",
+      "longVideoId": "6410342337112"
+    },
+    {
+      "rank": 3,
+      "gameId": 2026020639,
+      "home": "BOS",
+      "away": "EDM",
+      "shortVideoId": "6410341963112",
+      "longVideoId": "6410341592112"
+    }
+  ]
+}
