@@ -57,6 +57,14 @@
       "away": "WPG",
       "shortVideoId": "6410375093112",
       "longVideoId": "6410374591112"
+    },
+    {
+      "rank": 8,
+      "gameId": 2026020649,
+      "home": "DAL",
+      "away": "NYR",
+      "shortVideoId": "6410376090112",
+      "longVideoId": "6410374734112"
     }
   ]
 }
